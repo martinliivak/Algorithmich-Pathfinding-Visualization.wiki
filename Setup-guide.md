@@ -6,7 +6,7 @@ Dependencies:
 * tkinter (part of Python main distribution)
 * PIL (Python Imaging Library) (alternative Pillow) 
 
-#Setup  
+# Setup  
 ## With Anaconda
 
 This distribution already contains the required packages.
