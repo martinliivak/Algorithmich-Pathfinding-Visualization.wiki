@@ -17,7 +17,7 @@ Requires:
 `%PYTHON_HOME%\Scripts\easy_install.py pip`
 
 Install numpy
-* `python -m pip install --user numpy`
+* `python -m pip install --user numpy`  
 Install pillow
 * `python -m pip install --user Pillow`
 
